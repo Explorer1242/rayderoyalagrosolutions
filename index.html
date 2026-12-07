@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<!-- RaydeRoyal Agro. Solutions Ltd | Files: index.html (words) + style.css (looks) + script.js (behaviour) + images/ (photos). See README.md -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RaydeRoyal Agro. Solutions Ltd | One stop shop for all poultry agro. inputs</title>
+<meta name="description" content="Poultry production, day-old chicks, farm fresh eggs, feed, drugs, vaccines, equipment and farm consultancy in Awka North, Anambra State.">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- Look and design: style.css -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ICONS: hidden icon library. Each icon is used elsewhere with <use href="#i-name"> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+<symbol id="i-bird" viewBox="0 0 24 24"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/></symbol>
+<symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 22c6.23-.05 7.87-5.57 7.5-10-.36-4.34-3.95-9.96-7.5-10-3.55.04-7.14 5.66-7.5 10-.37 4.43 1.27 9.95 7.5 10z"/></symbol>
+<symbol id="i-chick" viewBox="0 0 24 24"><circle cx="11" cy="12.5" r="7"/><path d="M11 5.5C11 4 11.6 3 12.8 2.5"/><path d="M17.5 11.5 21 12.8l-3.5 1.2"/><path d="M9 19.5V22M13 19.5V22"/><path d="M14.5 10.5h.01"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-wheat" viewBox="0 0 24 24"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"/><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"/><path d="M18.47 13.47 20 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L11 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+</defs></svg>
+
+<!-- MENU BAR: logo, links, "Call us" button. Phone number: edit the tel: link below -->
+<nav><div class="wrap nav-in">
+  <a href="#home" class="brand"><span class="mark" role="img" aria-label="RaydeRoyal logo"></span>
+    <span><b>Rayde<i>Royal</i></b><small>Agro. Solutions Ltd</small></span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  <ul class="links" id="links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#inputs">Poultry Inputs</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a class="btn gold" href="tel:08033951965" style="padding:10px 18px"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> Call us</a></li>
+  </ul>
+</div></nav>
+
+<!-- HERO: big banner. The 5 .slide divs are the slideshow photos (images/rooster.jpg etc, set in style.css). Edit the headline and text here -->
+<header id="home" class="hero">
+  <div class="slides" id="slides">
+    <div class="slide img on" style="background-image:var(--im-rooster);background-position:center 22%"></div>
+    <div class="slide img" style="background-image:var(--im-coloured);background-position:center 40%"></div>
+    <div class="slide img" style="background-image:var(--im-broilers);background-position:center 45%"></div>
+    <div class="slide img" style="background-image:var(--im-dressed);background-position:center 50%"></div>
+    <div class="slide img" style="background-image:var(--im-sitting);background-position:center 8%"></div>
+  </div>
+  <div class="wrap hero-in">
+    <h1 class="reveal">One stop shop <span>for all poultry agro. inputs</span></h1>
+    <p class="reveal" style="--d:.15s">Birds, day-old chicks, farm fresh eggs, feed, drugs, vaccines and equipment, plus help setting up and running your poultry farm.</p>
+    <div class="cta reveal" style="--d:.3s">
+      <a href="#services" class="btn">Our services</a>
+      <a href="https://wa.me/2348033951965?text=Hello%20RaydeRoyal%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" class="btn out">Contact us <svg class="ic arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+  <div class="dots" id="dots" aria-label="Choose slide"></div>
+</header>
+
+<!-- TRUST STRIP: four short highlights under the hero -->
+<div class="trust"><div class="wrap">
+  <div class="tr"><em><svg class="ic " aria-hidden="true"><use href="#i-bird"/></svg></em><div><b>Broilers, noilers &amp; turkey</b><small>Production and processing</small></div></div>
+  <div class="tr"><em><svg class="ic " aria-hidden="true"><use href="#i-egg"/></svg></em><div><b>Farm fresh eggs</b><small>Sales and distribution</small></div></div>
+  <div class="tr"><em><svg class="ic " aria-hidden="true"><use href="#i-chick"/></svg></em><div><b>Day old chicks</b><small>And point of lay</small></div></div>
+  <div class="tr"><em><svg class="ic " aria-hidden="true"><use href="#i-box"/></svg></em><div><b>All poultry inputs</b><small>Feed, drugs, equipment</small></div></div>
+</div></div>
+
+<!-- ABOUT: company description, checklist, photo and the stats box (7 / 3 / 1 / Anambra) -->
+<section id="about"><div class="wrap split">
+  <div>
+    <span class="tag reveal">About us</span>
+    <h2 class="reveal">Everything your poultry business needs, in one place</h2>
+    <p class="lead reveal" style="--d:.1s">RaydeRoyal Agro. Solutions Ltd is based in Isuaniocha, Awka North, Anambra State. We produce and process poultry, and supply the inputs other poultry farmers need.</p>
+    <ul class="checks reveal" style="--d:.2s">
+      <li>Broilers, noilers and turkey</li>
+      <li>Day old chicks and point of lay</li>
+      <li>Feed, feed ingredients, drugs and vaccines</li>
+      <li>Farm setup, management and consultancy</li>
+    </ul>
+    <a href="https://wa.me/2348033951965?text=Hello%20RaydeRoyal%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" class="btn reveal" style="--d:.3s">Contact us <svg class="ic arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+  <div class="aboutpic img reveal" role="img" aria-label="Farm birds" style="--d:.15s">
+    <div class="stats">
+      <div><b>7</b><span>Services</span></div>
+      <div><b>3</b><span>Bird types</span></div>
+      <div><b>1</b><span>Stop shop</span></div>
+      <div><b>Anambra</b><span>State</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- SERVICES: one .card per service. To change a card photo, replace its file in images/ -->
+<section id="services"><div class="wrap">
+  <div class="sec-head">
+    <span class="tag reveal">What we do</span>
+    <h2 class="reveal">Our services</h2>
+    <p class="lead reveal" style="--d:.1s">From day-old chicks to farm setup, here is how we can help.</p>
+  </div>
+  <div class="cards">
+    <div class="card reveal"><div class="pic img" style="background-image:var(--im-prod)"></div><div class="body"><h3>Poultry production &amp; processing</h3><p>Broilers, noilers and turkey, produced and processed.</p></div></div>
+    <div class="card reveal" style="--d:.1s"><div class="pic img" style="background-image:var(--im-feeder);background-color:#e9eee7;background-size:contain"></div><div class="body"><h3>Poultry inputs</h3><p>Feed, drugs, vaccines, equipment and accessories.</p></div></div>
+    <div class="card reveal" style="--d:.2s"><div class="pic img" style="background-image:var(--im-chicks)"></div><div class="body"><h3>Day old chicks &amp; point of lay</h3><p>Sales and distribution of day old chicks and point of lay birds.</p></div></div>
+    <div class="card reveal" style="--d:.3s"><div class="pic img" style="background-image:var(--im-layers)"></div><div class="body"><h3>Farm fresh eggs</h3><p>Sales and distribution of farm fresh eggs.</p></div></div>
+    <div class="card reveal"><div class="pic img" style="background-image:var(--im-feedmix);background-size:contain;background-color:#fff"></div><div class="body"><h3>Feed ingredients</h3><p>All the ingredients you need for feed formulation.</p></div></div>
+    <div class="card reveal" style="--d:.1s"><div class="pic img" style="background-image:var(--im-bananas)"></div><div class="body"><h3>Agro commodities</h3><p>Sales, marketing and distribution of agro commodities.</p></div></div>
+    <div class="card reveal" style="--d:.2s"><div class="pic img" style="background-image:var(--im-setup)"></div><div class="body"><h3>Farm setup &amp; consultancy</h3><p>Poultry farm setup, management and consultancy.</p></div></div>
+    <div class="card cta-card reveal" style="--d:.3s"><h3>Need something else?</h3><p>Message us and tell us what your farm needs.</p><a class="btn gold" href="https://wa.me/2348033951965?text=Hello%20RaydeRoyal%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat with us <svg class="ic arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</div></section>
+
+<!-- POULTRY INPUTS: chips (Feed, Drugs...) and a scrolling photo strip. Each <figure> = one photo + caption -->
+<section id="inputs"><div class="wrap">
+  <span class="tag reveal">Poultry inputs</span>
+  <h2 class="reveal">Everything your farm needs</h2>
+  <p class="lead reveal" style="--d:.1s">Stock your farm from one supplier instead of running around town.</p>
+  <div class="chips reveal" style="--d:.2s"><span>Feed</span><span>Feed ingredients</span><span>Drugs</span><span>Vaccines</span><span>Equipment</span><span>Accessories</span></div>
+  <div class="strip reveal">
+    <figure><div class="img" style="background-image:var(--im-feeder);background-size:contain;background-color:#fff"></div><figcaption>Feeders</figcaption></figure>
+    <figure><div class="img" style="background-image:var(--im-setup)"></div><figcaption>Battery cages</figcaption></figure>
+    <figure><div class="img" style="background-image:var(--im-incub);background-position:center top"></div><figcaption>Egg incubators</figcaption></figure>
+    <figure><div class="img" style="background-image:var(--im-lamp);background-color:#fff"></div><figcaption>Heating lamps</figcaption></figure>
+    <figure><div class="img" style="background-image:var(--im-crate1);background-size:contain;background-color:#eef0ea"></div><figcaption>Transport crates</figcaption></figure>
+    <figure><div class="img" style="background-image:var(--im-crate2)"></div><figcaption>Poultry crates</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- GALLERY: photo grid. --h sets how tall each photo is -->
+<section id="gallery"><div class="wrap">
+  <div class="sec-head">
+    <span class="tag reveal">Gallery</span>
+    <h2 class="reveal">From our farm</h2>
+  </div>
+  <div class="gal">
+    <div class="img reveal" style="background-image:var(--im-g1);--h:320px"></div>
+    <div class="img reveal" style="background-image:var(--im-g2);--h:220px;--d:.1s"></div>
+    <div class="img reveal" style="background-image:var(--im-g3);--h:300px;--d:.2s"></div>
+    <div class="img reveal" style="background-image:var(--im-g4);--h:280px"></div>
+    <div class="img reveal" style="background-image:var(--im-dressed);--h:240px;--d:.1s"></div>
+    <div class="img reveal" style="background-image:var(--im-chicks);--h:260px;--d:.2s"></div>
+  </div>
+</div></section>
+
+<!-- CONTACT: address, phone numbers, Facebook link and the order form (sends to WhatsApp, see script.js) -->
+<section id="contact"><div class="wrap split">
+  <div>
+    <span class="tag reveal">Contact us</span>
+    <h2 class="reveal">Ready to place an order?</h2>
+    <p class="lead reveal" style="--d:.1s">Call us, or fill the form and it opens a WhatsApp message to us.</p>
+    <div class="info reveal" style="--d:.2s">
+      <div><em><svg class="ic " aria-hidden="true"><use href="#i-pin"/></svg></em><span><b>Address</b>Isuaniocha, Awka North Local Government Area, Anambra State</span></div>
+      <div><em><svg class="ic " aria-hidden="true"><use href="#i-phone"/></svg></em><span><b>Phone</b><a href="tel:08033951965">08033951965</a><br><a href="tel:08034419010">08034419010</a></span></div>
+      <div><em><svg class="ic fill " aria-hidden="true"><use href="#i-fb"/></svg></em><span><b>Facebook</b><a href="https://www.facebook.com/share/19YWy4B9eZ/?mibextid=wwXIfr" target="_blank" rel="noopener">Follow us on Facebook</a></span></div>
+    </div>
+  </div>
+  <form id="form" class="reveal" style="--d:.15s">
+    <input type="text" id="n" placeholder="Your name" required aria-label="Your name">
+    <select id="s" aria-label="What do you need?">
+      <option>Poultry production &amp; processing</option><option>Poultry inputs (feed, drugs, equipment)</option>
+      <option>Day old chicks / point of lay</option><option>Farm fresh eggs</option>
+      <option>Feed ingredients</option><option>Agro commodities</option><option>Farm setup &amp; consultancy</option>
+    </select>
+    <textarea id="m" placeholder="Tell us what you need" required aria-label="Message"></textarea>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+    <small>This opens WhatsApp on your phone with your message ready to send.</small>
+  </form>
+</div></section>
+
+<!-- FOOTER -->
+<footer><div class="wrap"><a class="fbbtn" href="https://www.facebook.com/share/19YWy4B9eZ/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="RaydeRoyal on Facebook"><svg class="ic fill" aria-hidden="true"><use href="#i-fb"/></svg></a><b>RaydeRoyal Agro. Solutions Ltd</b>One stop shop for all poultry agro. inputs<br>© <span id="y"></span> RaydeRoyal Agro. Solutions Ltd. All rights reserved.</div></footer>
+
+<!-- FLOATING WHATSAPP BUTTON (stays bottom-right while scrolling) -->
+<a class="wa" href="https://wa.me/2348033951965?text=Hello%20RaydeRoyal%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+
+<!-- All behaviour (menu, slideshow, form) lives in script.js -->
+<script src="script.js"></script>
+</body>
+</html>

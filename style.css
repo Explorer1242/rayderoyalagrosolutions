@@ -1,0 +1,241 @@
+/* ==========================================================
+   RaydeRoyal Agro. Solutions Ltd - style.css
+   This file controls how the website LOOKS (colours, fonts,
+   spacing, layout). Words are in index.html, behaviour is in
+   script.js.
+
+   CONTENTS
+   1. Photo list (images/ folder)
+   2. Colours and fonts
+   3. Basics (reset, containers, headings, buttons)
+   4. Menu bar
+   5. Hero (big top banner + slideshow)
+   6. Trust strip (4 items under the hero)
+   7. About
+   8. Services
+   9. Poultry Inputs
+  10. Gallery
+  11. Contact + form
+  12. WhatsApp floating button
+  13. Footer
+  14. Scroll fade-in animation
+  15. Tablet and phone layouts
+   ========================================================== */
+
+/* 1. PHOTO LIST: to change a photo, replace the file in the
+   images/ folder using the SAME file name. */
+:root{
+  --im-mark:url(images/mark.jpg);
+  --im-rooster:url(images/rooster.jpg);
+  --im-coloured:url(images/coloured.jpg);
+  --im-broilers:url(images/broilers.jpg);
+  --im-dressed:url(images/dressed.jpg);
+  --im-sitting:url(images/sitting.jpg);
+  --im-about:url(images/about.jpg);
+  --im-prod:url(images/prod.jpg);
+  --im-chicks:url(images/chicks.jpg);
+  --im-layers:url(images/layers.jpg);
+  --im-bananas:url(images/bananas.jpg);
+  --im-setup:url(images/setup.jpg);
+  --im-feeder:url(images/feeder.jpg);
+  --im-crate1:url(images/crate1.jpg);
+  --im-crate2:url(images/crate2.jpg);
+  --im-lamp:url(images/lamp.jpg);
+  --im-incub:url(images/incub.jpg);
+  --im-g1:url(images/g1.jpg);
+  --im-g2:url(images/g2.jpg);
+  --im-g3:url(images/g3.jpg);
+  --im-g4:url(images/g4.jpg);
+  --im-feedmix:url(images/feedmix.jpg);
+}
+
+/* 2. COLOURS AND FONTS: change a colour here and it updates everywhere */
+:root{
+  --g:#0e5a22;      /* main green: buttons, headings, icons */
+  --g2:#0a3f17;     /* dark green: Poultry Inputs section, footer */
+  --gold:#b07d12;   /* gold: small labels like "About us" */
+  --sun:#f2a900;    /* bright yellow: Call us button, active menu line */
+  --soft:#f1f6ee;   /* pale green: Services and Contact backgrounds */
+  --ink:#17251b;    /* main text colour */
+  --muted:#586559;  /* grey-green: smaller descriptive text */
+  --line:#dde6d9;   /* thin border lines */
+  --head:'Lora',Georgia,serif;                      /* heading font */
+  --body:'Nunito Sans',system-ui,sans-serif         /* body font */
+}
+
+/* 3. BASICS */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+h1,h2,h3{font-family:var(--head);line-height:1.15}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);color:var(--g);margin-bottom:12px}
+.tag{color:var(--gold);font-weight:700;font-size:.85rem;margin-bottom:8px;display:block}
+.lead{color:var(--muted);max-width:56ch}
+.ic{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.25em;flex:none}
+.ic.fill{fill:currentColor;stroke:none}
+.ic.big{width:64px;height:64px;color:#fff;stroke-width:1.5}
+.info em .ic{width:20px;height:20px}
+.img{background-size:cover;background-position:center;background-repeat:no-repeat}
+.btn{display:inline-block;padding:14px 26px;border-radius:8px;font-weight:700;border:2px solid var(--g);background:var(--g);color:#fff;cursor:pointer;font:inherit;font-weight:700;transition:transform .2s,box-shadow .2s}
+.btn .arr{margin-left:6px;transition:transform .2s}
+.btn:hover .arr{transform:translateX(4px)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(14,90,34,.25)}
+.btn.out{background:#fff;color:var(--g)}
+.btn.gold{background:var(--sun);border-color:var(--sun);color:#1b1500}
+
+
+/* 4. MENU BAR (stays at the top while scrolling) */
+nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{width:50px;height:44px;background-size:contain;background-repeat:no-repeat;background-position:center;background-image:var(--im-mark)}
+.brand b{display:block;font-family:var(--head);font-size:1.25rem;color:var(--g);line-height:1}
+.brand b i{font-style:normal;color:var(--gold)}
+.brand small{font-size:.72rem;color:var(--muted)}
+.links{display:flex;gap:26px;list-style:none;align-items:center}
+.links a{font-weight:700;font-size:.92rem;color:var(--ink);padding:6px 0;border-bottom:2px solid transparent}
+.links a:hover,.links a.active{border-color:var(--sun);color:var(--g)}
+.burger{display:none;background:none;border:0;font-size:1.8rem;cursor:pointer;color:var(--g)}
+
+
+/* 5. HERO: full-width photo slideshow with text on top */
+/* min-height below = how tall the hero is */
+.hero{position:relative;overflow:hidden;min-height:640px;display:flex;align-items:center}
+.slide{position:absolute;inset:0;opacity:0;transform:scale(1.07);transition:opacity 1.3s ease,transform 7s ease}
+.slide.on{opacity:1;transform:scale(1)}
+/* dark green shade on the left so the white text is easy to read */
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,45,16,.85) 0,rgba(8,45,16,.6) 38%,rgba(8,45,16,.12) 75%,rgba(8,45,16,0) 100%)}
+.hero-in{position:relative;z-index:2;width:100%;padding-top:70px;padding-bottom:90px}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.8rem);color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35);max-width:13ch;text-transform:uppercase}
+.hero h1 span{color:#ffd45e}
+.hero p{margin:20px 0 30px;max-width:46ch;color:#f1f7f1;text-shadow:0 1px 8px rgba(0,0,0,.4);font-size:1.1rem}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.dots{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:20px;display:flex;gap:8px}
+.dots button{width:11px;height:11px;border-radius:50%;border:2px solid #fff;background:rgba(255,255,255,.4);cursor:pointer;padding:0}
+.dots button.on{background:var(--sun);border-color:var(--sun)}
+
+
+/* 6. TRUST STRIP */
+.trust{border-bottom:1px solid var(--line);background:#fff}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.tr{display:flex;gap:12px;align-items:center;padding:22px 16px;border-right:1px solid var(--line)}
+.tr:last-child{border:0}
+.tr em{font-style:normal;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-size:1.3rem;flex:none}
+.tr b{display:block;font-size:1rem;line-height:1.25}
+.tr small{display:block;color:var(--muted);line-height:1.4;font-size:.88rem}
+
+
+/* 7. ABOUT (also used by the Contact section: text on one side, picture/form on the other) */
+.split{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.checks{list-style:none;margin:22px 0 28px;display:grid;gap:10px}
+.checks li::before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:.75rem;margin-right:10px}
+.aboutpic{position:relative;height:440px;border-radius:16px;background-image:var(--im-about);margin-bottom:46px}
+.stats{position:absolute;left:5%;right:5%;bottom:-46px;background:var(--g);color:#fff;border-radius:14px;display:grid;grid-template-columns:repeat(4,1fr);padding:18px 8px;text-align:center}
+.stats b{display:block;font-family:var(--head);font-size:1.5rem}
+.stats span{font-size:.78rem;opacity:.85}
+
+
+/* 8. SERVICES */
+#services{background:var(--soft)}
+.sec-head{text-align:center;margin-bottom:44px}
+.sec-head .lead{margin:0 auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(14,60,24,.06);transition:transform .25s}
+.card:hover{transform:translateY(-4px)}
+.pic{height:170px;position:relative}
+.pic.plain{display:grid;place-items:center;font-size:3.4rem;background:linear-gradient(135deg,var(--g),#2f8d40)}
+.card .body{padding:22px 20px 24px}
+.card h3{font-size:1.15rem;color:var(--g);margin-bottom:6px}
+.card p{color:var(--muted);font-size:.95rem}
+.card.cta-card{background:var(--g);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:28px;border:0}
+.card.cta-card h3{color:#fff;font-size:1.4rem;margin-bottom:10px}
+.card.cta-card p{color:#d3e6d4;margin-bottom:18px}
+
+
+/* 9. POULTRY INPUTS */
+#inputs{background:var(--g2);color:#fff}
+#inputs h2{color:#fff}
+#inputs .lead{color:#c4d8c6}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 36px}
+.chips span{border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:7px 16px;font-weight:700;font-size:.9rem}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.strip figure{flex:0 0 220px;scroll-snap-align:start}
+.strip .img{height:220px;border-radius:12px;background-color:#fff;background-size:cover}
+.strip figcaption{margin-top:8px;font-weight:700;font-size:.92rem}
+
+
+/* 10. GALLERY */
+.gal{columns:3;column-gap:14px}
+.gal .img{break-inside:avoid;margin-bottom:14px;border-radius:12px;height:var(--h,260px)}
+
+
+/* 11. CONTACT AND FORM */
+#contact{background:var(--soft)}
+.info{display:grid;gap:18px;margin-top:26px}
+.info div{display:flex;gap:14px;align-items:flex-start}
+.info em{font-style:normal;width:42px;height:42px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;flex:none}
+.info b{display:block}
+.info a:hover{color:var(--g);text-decoration:underline}
+form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;display:grid;gap:14px}
+input,select,textarea{font:inherit;padding:13px;border:1px solid #c9d6c6;border-radius:8px;width:100%;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+form small{color:var(--muted)}
+
+/* 12. WHATSAPP FLOATING BUTTON (bottom-right corner) */
+.wa{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:90;width:48px;height:48px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.25);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:26px;height:26px;fill:#fff}
+.wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:waPulse 2.2s ease-out infinite}
+@keyframes waPulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.wa::after{animation:none}}
+
+/* 13. FOOTER */
+footer{background:var(--g2);color:#c4d8c6;padding:30px 0;text-align:center;font-size:.92rem}
+.fbbtn{width:42px;height:42px;border-radius:50%;background:#fff;color:var(--g);display:grid;place-items:center;margin:0 auto 14px;transition:transform .2s}
+.fbbtn:hover{transform:scale(1.1)}
+.fbbtn .ic{width:22px;height:22px}
+footer b{color:#fff;font-family:var(--head);font-size:1.1rem;display:block;margin-bottom:4px}
+
+
+/* 14. SCROLL FADE-IN: elements with class "reveal" slide up when they appear */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0s)}
+.reveal.show{opacity:1;transform:none}
+
+
+/* 15. TABLET (up to 900px wide) AND PHONE (up to 760px wide) LAYOUTS */
+@media (max-width:900px){
+  .split{grid-template-columns:1fr;gap:40px}
+  .trust .wrap{grid-template-columns:1fr}
+  .tr{border-right:0;border-bottom:1px solid var(--line);padding:18px 4px}
+  .tr:last-child{border-bottom:0}
+  .gal{columns:2}
+}
+@media (max-width:760px){
+
+  .burger{display:block}
+  .links{position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 24px 26px;gap:16px;border-bottom:1px solid var(--line);display:none}
+  .links.open{display:flex}
+  section{padding:64px 0}
+  .slide{inset:0;-webkit-mask-image:none;mask-image:none}
+  .dots{left:50%}
+  /* dark green shade on the left so the white text is easy to read */
+.hero::before{background:linear-gradient(180deg,rgba(8,45,16,.62) 0,rgba(8,45,16,.4) 100%)}
+  .hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+  .hero h1 span{color:#ffd45e}
+  .hero p{color:#f1f7f1;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+  .slide{transition:opacity 1s ease,transform 6s ease}
+  .hero{min-height:520px}
+  .brand small{display:none}
+  .stats{grid-template-columns:1fr 1fr;gap:12px;bottom:-84px}
+  .aboutpic{margin-bottom:96px;height:340px}
+}
+/* respect people who turn animations off on their phone */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .slide{transition:opacity .01s;transform:none}
+}
